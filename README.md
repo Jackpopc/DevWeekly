@@ -1,8 +1,4 @@
-> **高考志愿**、**考研保研**、**副业赚钱**、**职业规划**、**简历优化**，微信欢迎加入[《猴哥成长营》](https://www.yuque.com/jackpop/ulig5a/srnochggbsa2eltw?singleDoc#)！
-
-<p align="center">
-    <img src="https://s11.ax1x.com/2023/12/23/pi7qxU0.md.jpg" height="400"></img>
-</p>
+> Excel&Google sheet智能分析工具：https://github.com/Jackpopc/tallysnap
 
 <h1 align="left">DevWeekly</h1>
 <p align="center">
