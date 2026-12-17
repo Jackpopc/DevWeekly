@@ -1,6 +1,6 @@
 <div align="center">
 
-# DevWeekly 2.0 · 第 {{ISSUE_NUM}} 期（总第 {{TOTAL_NUM}} 期）
+# DevWeekly · 第 {{ISSUE_NUM}} 期
 
 **发布日期**：{{DATE}} ｜ **本期关键词**：`{{KEYWORDS}}`
 

@@ -1,15 +1,15 @@
 ---
 name: devweekly-curator
 description: >-
-  Curate, filter, summarize, and publish weekly issues for DevWeekly 2.0.
+  Curate, filter, summarize, and publish weekly issues for DevWeekly.
   Use when collecting weekly AI Agent/Skill/DevTool candidates, searching X/tech
   blogs for high-signal insights, generating a reviewable candidate checklist,
   or turning user-approved items into a formatted weekly issue and updating README.md.
 ---
 
-# DevWeekly 2.0 周刊采编与把关工作流
+# DevWeekly 周刊采编与把关工作流
 
-本 Skill 固化了 **DevWeekly 2.0** 的周刊采编标准与执行流程：由 Agent 完成高信噪比采集、去重与初筛，由维护者（用户）做最终勾选把关，再由 Agent 成稿并更新目录。
+本 Skill 固化了 **DevWeekly** 的周刊采编标准与执行流程：由 Agent 完成高信噪比采集、去重与初筛，由维护者（用户）做最终勾选把关，再由 Agent 成稿并更新目录。
 
 ---
 

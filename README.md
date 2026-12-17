@@ -1,6 +1,6 @@
 <div align="center">
 
-# DevWeekly 2.0
+# DevWeekly
 
 **AI 时代的开发者周刊 · 聚焦 Agent / Skill 生态、AI 效率工具与一线硬核洞见**
 
@@ -12,18 +12,18 @@
   <img alt="Focus" src="https://img.shields.io/badge/Focus-AI%20%7C%20Skills%20%7C%20DevTools-0ea5e9?style=flat-square">
 </p>
 
-[最新目录](#-2026-年--devweekly-20-目录) · [板块体系](#-内容板块与升级理念) · [投稿推荐](#-投稿与共建) · [订阅关注](#-订阅与交流) · [历史归档](#-历史归档)
+[最新目录](#-2026-年目录) · [板块体系](#-内容板块与定位) · [投稿推荐](#-投稿与共建) · [订阅关注](#-订阅与交流) · [历史归档](#-历史归档)
 
 </div>
 
 ---
 
 > [!NOTE]
-> **DevWeekly 2.0 全新重启**：告别过去单一的“泛开源列表”模式，新版周刊全面聚焦 **AI 工程实践与开发者效率**——以可直接上手的 **Skill / Agent / AI 工具** 为主力，搭配 **X（Twitter）一线大佬思考、幕后故事与深度好文的核心观点提炼**，每周五为你过滤噪音、留存高密度信息。
+> **DevWeekly 全新升级**：告别过去单一的“泛开源列表”模式，新版周刊全面聚焦 **AI 工程实践与开发者效率**——以可直接上手的 **Skill / Agent / AI 工具** 为主力，搭配 **X（Twitter）一线大佬思考、幕后故事与深度好文的核心观点提炼**，每周为你过滤噪音、留存高密度信息。
 
 ---
 
-## 🧭 内容板块与升级理念
+## 🧭 内容板块与定位
 
 每期精选约 **12–15 项**高价值内容，宁缺毋滥，拒绝信息过载：
 
@@ -37,12 +37,34 @@
 
 ---
 
-## 📅 2026 年 · DevWeekly 2.0 目录
+## 📅 2026 年目录
 
 <!-- WEEKLY_INDEX_START -->
+### 12月
+
 | 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |
 | :--- | :---: | :--- | :---: |
-| **v2.0 第 1 期**（总第 38 期） | 2026-12-17 | Agent Skills, MCP, AI Coding, 本地推理 | [阅读本期](./weekly/2026/2026-12-17-weekly.md) |
+| **第 11 期** | 2026-12-17 | Agent Skills, MCP, AI Coding, 本地推理 | [阅读本期](./weekly/2026/2026-12-17-weekly.md) |
+| **第 10 期** | 2026-12-10 | Windows MCP, 睡眠烧 Token, 8GB 跑 35B, Anthropic & OpenAI | [阅读本期](./weekly/2026/2026-12-10-weekly.md) |
+| **第 9 期** | 2026-12-03 | Rust MCP, Anti-Slop, Self-Hosting, 秘密模型讨论 | [阅读本期](./weekly/2026/2026-12-03-weekly.md) |
+
+### 11月
+
+| 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |
+| :--- | :---: | :--- | :---: |
+| **第 8 期** | 2026-11-26 | Anthropic 研发实践, 游戏 Agent, 本地推理, 桌面桌宠 | [阅读本期](./weekly/2026/2026-11-26-weekly.md) |
+| **第 7 期** | 2026-11-19 | Antigravity 插件, Mobile 测试, 推理优化 Skill, Satya Nadella | [阅读本期](./weekly/2026/2026-11-19-weekly.md) |
+| **第 6 期** | 2026-11-12 | MCP 控手机, 本地个人 Agent, 视觉讲解 Skill, GGUF 量化 | [阅读本期](./weekly/2026/2026-11-12-weekly.md) |
+| **第 5 期** | 2026-11-05 | Agent Skills, 架构图, 代码面试, AWS Trainium | [阅读本期](./weekly/2026/2026-11-05-weekly.md) |
+
+### 10月
+
+| 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |
+| :--- | :---: | :--- | :---: |
+| **第 4 期** | 2026-10-29 | Anthropic S-1, Agent 安全, Codebase Map, 端侧 Agent | [阅读本期](./weekly/2026/2026-10-29-weekly.md) |
+| **第 3 期** | 2026-10-22 | Render Agent, 代码理解, Apple Silicon, Benchmark | [阅读本期](./weekly/2026/2026-10-22-weekly.md) |
+| **第 2 期** | 2026-10-15 | Blender Skill, Cost Control, Anthropic, MoE 推理 | [阅读本期](./weekly/2026/2026-10-15-weekly.md) |
+| **第 1 期** | 2026-10-08 | Agent Skills, Claude Code, 本地大模型, Haiku 5.5 | [阅读本期](./weekly/2026/2026-10-08-weekly.md) |
 <!-- WEEKLY_INDEX_END -->
 
 ---
@@ -80,7 +102,7 @@
 以下为早期版本内容，保留原始链接以供查阅：
 
 <details>
-<summary><b>🗂️ DevWeekly 1.0（2022.07 – 2023.10，共 37 期）</b></summary>
+<summary><b>🗂️ 早期 DevWeekly 归档（2022.07 – 2023.10，共 37 期）</b></summary>
 
 ### 2023 年
 - ⭐️ [第37期：当打开终端并输入“ls”时会发生什么？](./weekly/2023-10-27-weekly.md)

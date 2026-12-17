@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢为 **DevWeekly 2.0** 推荐好文或行业洞见！不仅限于纯技术教程，非常欢迎一线团队的思考、复盘与有趣分享。
+        感谢为 **DevWeekly** 推荐好文或行业洞见！不仅限于纯技术教程，非常欢迎一线团队的思考、复盘与有趣分享。
   - type: dropdown
     id: source_type
     attributes:
