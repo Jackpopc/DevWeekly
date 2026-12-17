@@ -1,0 +1,43 @@
+name: 🔧 推荐开源项目 / Skill / AI 工具
+description: 自荐或推荐 AI Agent、Skill、MCP Server、AI Coding / CLI 工具或硬核开源项目
+title: "[项目推荐] "
+labels: ["recommendation", "project"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢为 **DevWeekly 2.0** 推荐优质项目！请尽量补充“解决什么问题”和“核心亮点”，方便编辑整理。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属板块
+      options:
+        - 🤖 AI Agent & Skill 生态（Skill / MCP / 工作流）
+        - 🛠️ AI 开发与效率工具（AI Coding / CLI / 插件 / 本地工具）
+        - 🧠 模型与硬核前沿（开源模型 / 推理 / 底层架构）
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 项目名称
+      placeholder: 例如：awesome-agent-skills
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 项目链接
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 一句话定位与核心亮点
+      description: 它解决什么问题？有什么与众不同的地方或适用场景？
+      placeholder: |
+        - 一句话定位：...
+        - 核心亮点：...
+    validations:
+      required: true

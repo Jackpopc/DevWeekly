@@ -1,0 +1,43 @@
+name: 💡 推荐好文 / X 大佬观点 / 深度思考
+description: 推荐 X（Twitter）技术大佬长文/思考、幕后故事或高质量工程博客
+title: "[文章推荐] "
+labels: ["recommendation", "article"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢为 **DevWeekly 2.0** 推荐好文或行业洞见！不仅限于纯技术教程，非常欢迎一线团队的思考、复盘与有趣分享。
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: 内容来源类型
+      options:
+        - X / Twitter 长文或 Thread
+        - 工程博客 / 官方技术文章
+        - 幕后故事 / 行业观察 / 访谈
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 文章 / 帖子标题
+      placeholder: 用一句话概括主题或直接填写原标题
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 原文链接
+      placeholder: https://x.com/... 或 https://...
+    validations:
+      required: true
+  - type: textarea
+    id: takeaways
+    attributes:
+      label: 核心摘要与关键观点（可选）
+      description: 你觉得这篇文章最打动你的 1–3 个观点是什么？
+      placeholder: |
+        - 一句话看点：...
+        - 关键观点：...
+    validations:
+      required: false

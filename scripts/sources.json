@@ -1,0 +1,81 @@
+{
+  "days_back": 7,
+  "github_repo_issues": "Jackpopc/DevWeekly",
+  "github_queries": [
+    {
+      "section": "🤖 AI Agent & Skill 生态",
+      "label": "Agent Skills（本周新星）",
+      "query": "agent-skills",
+      "created_days_back": 30,
+      "min_stars": 15,
+      "limit": 8
+    },
+    {
+      "section": "🤖 AI Agent & Skill 生态",
+      "label": "MCP Servers（本周新星）",
+      "query": "mcp-server",
+      "created_days_back": 30,
+      "min_stars": 20,
+      "limit": 8
+    },
+    {
+      "section": "🤖 AI Agent & Skill 生态",
+      "label": "AI Agents（本周活跃）",
+      "query": "ai-agent",
+      "created_days_back": 45,
+      "min_stars": 50,
+      "limit": 6
+    },
+    {
+      "section": "🛠️ AI 开发与效率工具",
+      "label": "AI Coding & CLI",
+      "query": "claude-code",
+      "created_days_back": 45,
+      "min_stars": 25,
+      "limit": 8
+    },
+    {
+      "section": "🛠️ AI 开发与效率工具",
+      "label": "AI CLI / DevTools",
+      "query": "ai-coding",
+      "created_days_back": 45,
+      "min_stars": 20,
+      "limit": 6
+    },
+    {
+      "section": "🧠 模型与硬核前沿",
+      "label": "LLM / Inference / RAG",
+      "query": "llm-inference",
+      "created_days_back": 60,
+      "min_stars": 30,
+      "limit": 5
+    }
+  ],
+  "hacker_news": {
+    "min_points": 50,
+    "queries": [
+      "Show HN AI",
+      "Anthropic",
+      "MCP",
+      "Agent"
+    ],
+    "limit_per_query": 6
+  },
+  "rss_feeds": [
+    {
+      "name": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/atom/everything/",
+      "limit": 6
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "limit": 5
+    },
+    {
+      "name": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "limit": 4
+    }
+  ]
+}
