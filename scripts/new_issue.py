@@ -4,7 +4,7 @@
 from __future__ import annotations
 
 import argparse
-import re
+import html
 from datetime import date
 from pathlib import Path
 
@@ -58,38 +58,24 @@ def update_readme_index(issue_num: int, pub_date: date, keywords: str, rel_path:
     before, rest = readme.split(INDEX_START, 1)
     block, after = rest.split(INDEX_END, 1)
 
-    month_heading = f"### {pub_date.month}月"
-    new_row = f"| **第 {issue_num} 期** | {pub_date.isoformat()} | {keywords} | [阅读本期](./{rel_path}) |"
-    table_header = [
-        "| 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |",
-        "| :--- | :---: | :--- | :---: |",
-    ]
+    if rel_path in block:
+        return readme
 
-    sections: dict[int, list[str]] = {}
-    current_month: int | None = None
-    for line in block.strip().splitlines():
-        m = re.match(r"^###\s*(\d{1,2})月\s*$", line.strip())
-        if m:
-            current_month = int(m.group(1))
-            sections.setdefault(current_month, [])
-        elif current_month is not None and line.strip().startswith("|"):
-            sections[current_month].append(line)
+    month_row = f'    <tr><td colspan="4"><strong>{pub_date.month}月</strong></td></tr>'
+    new_row = (
+        "    <tr>\n"
+        f"      <td><strong>第 {issue_num} 期</strong></td>\n"
+        f'      <td align="center">{pub_date.isoformat()}</td>\n'
+        f"      <td>{html.escape(keywords)}</td>\n"
+        f'      <td align="center"><a href="./{rel_path}">阅读本期</a></td>\n'
+        "    </tr>"
+    )
 
-    if pub_date.month not in sections or len(sections[pub_date.month]) < 2:
-        sections[pub_date.month] = list(table_header)
+    if month_row in block:
+        updated_block = block.replace(month_row, f"{month_row}\n{new_row}", 1)
+    else:
+        updated_block = block.replace("  <tbody>\n", f"  <tbody>\n{month_row}\n{new_row}\n", 1)
 
-    rows = sections[pub_date.month]
-    if not any(rel_path in r for r in rows):
-        rows.insert(2, new_row)
-
-    rendered_sections: list[str] = []
-    for m in sorted(sections.keys(), reverse=True):
-        rendered_sections.append(f"### {m}月")
-        rendered_sections.append("")
-        rendered_sections.extend(sections[m])
-        rendered_sections.append("")
-
-    updated_block = "\n" + "\n".join(rendered_sections)
     return f"{before}{INDEX_START}{updated_block}{INDEX_END}{after}"
 
 

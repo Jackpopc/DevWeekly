@@ -27,44 +27,100 @@
 
 每期精选约 **12–15 项**高价值内容，宁缺毋滥，拒绝信息过载：
 
-| 板块 | 定位与覆盖范围 | 每期占比 |
-| :--- | :--- | :---: |
-| **🤖 AI Agent & Skill 生态** | `Skill`、`MCP Server`、Agent 工作流编排、Memory / Context 工具等**拿来即用**的能力单元 | **主力（4–5 项）** |
-| **🛠️ AI 开发与效率工具** | AI Coding 助手、CLI 神器、IDE 插件、Prompt / Eval / 调试工具、本地推理与提效工具 | **主力（4–5 项）** |
-| **🧠 模型与硬核前沿** | 本周真正有突破的开源模型、微调/推理架构与底层工程项目 | 精选（1–2 项） |
-| **💡 洞见与好文精选** | 收录 **X 上 Anthropic / OpenAI 等一线团队大佬的思考、趣闻与工程博客**，附**一句话看点 + 核心摘要 + 关键观点** | 重点（2–4 篇） |
-| **⚡ 本周速览** | 一句话播报本周 AI 与开源圈的重要版本发布、行业规范与热点动态 | 轻量（2–3 条） |
+| 板块 | 定位与覆盖范围 |
+| :--- | :--- |
+| **🤖 AI Agent & Skill 生态** | `Skill`、`MCP Server`、Agent 工作流编排、Memory / Context 工具等**拿来即用**的能力单元 |
+| **🛠️ AI 开发与效率工具** | AI Coding 助手、CLI 神器、IDE 插件、Prompt / Eval / 调试工具、本地推理与提效工具 |
+| **🧠 模型与硬核前沿** | 本周真正有突破的开源模型、微调/推理架构与底层工程项目 |
+| **💡 洞见与好文精选** | 收录 **X 上 Anthropic / OpenAI 等一线团队大佬的思考、趣闻与工程博客**，附**一句话看点 + 核心摘要 + 关键观点** |
+| **⚡ 本周速览** | 一句话播报本周 AI 与开源圈的重要版本发布、行业规范与热点动态 |
 
 ---
 
 ## 📅 2026 年目录
 
 <!-- WEEKLY_INDEX_START -->
-### 12月
-
-| 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |
-| :--- | :---: | :--- | :---: |
-| **第 11 期** | 2026-12-17 | Agent Skills, MCP, AI Coding, 本地推理 | [阅读本期](./weekly/2026/2026-12-17-weekly.md) |
-| **第 10 期** | 2026-12-10 | Windows MCP, 睡眠烧 Token, 8GB 跑 35B, Anthropic & OpenAI | [阅读本期](./weekly/2026/2026-12-10-weekly.md) |
-| **第 9 期** | 2026-12-03 | Rust MCP, Anti-Slop, Self-Hosting, 秘密模型讨论 | [阅读本期](./weekly/2026/2026-12-03-weekly.md) |
-
-### 11月
-
-| 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |
-| :--- | :---: | :--- | :---: |
-| **第 8 期** | 2026-11-26 | Anthropic 研发实践, 游戏 Agent, 本地推理, 桌面桌宠 | [阅读本期](./weekly/2026/2026-11-26-weekly.md) |
-| **第 7 期** | 2026-11-19 | Antigravity 插件, Mobile 测试, 推理优化 Skill, Satya Nadella | [阅读本期](./weekly/2026/2026-11-19-weekly.md) |
-| **第 6 期** | 2026-11-12 | MCP 控手机, 本地个人 Agent, 视觉讲解 Skill, GGUF 量化 | [阅读本期](./weekly/2026/2026-11-12-weekly.md) |
-| **第 5 期** | 2026-11-05 | Agent Skills, 架构图, 代码面试, AWS Trainium | [阅读本期](./weekly/2026/2026-11-05-weekly.md) |
-
-### 10月
-
-| 期数 | 发布日期 | 本期核心看点 / 关键词 | 传送门 |
-| :--- | :---: | :--- | :---: |
-| **第 4 期** | 2026-10-29 | Anthropic S-1, Agent 安全, Codebase Map, 端侧 Agent | [阅读本期](./weekly/2026/2026-10-29-weekly.md) |
-| **第 3 期** | 2026-10-22 | Render Agent, 代码理解, Apple Silicon, Benchmark | [阅读本期](./weekly/2026/2026-10-22-weekly.md) |
-| **第 2 期** | 2026-10-15 | Blender Skill, Cost Control, Anthropic, MoE 推理 | [阅读本期](./weekly/2026/2026-10-15-weekly.md) |
-| **第 1 期** | 2026-10-08 | Agent Skills, Claude Code, 本地大模型, Haiku 5.5 | [阅读本期](./weekly/2026/2026-10-08-weekly.md) |
+<table>
+  <thead>
+    <tr>
+      <th align="left">期数</th>
+      <th align="center">发布日期</th>
+      <th align="left">本期核心看点 / 关键词</th>
+      <th align="center">传送门</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td colspan="4"><strong>12月</strong></td></tr>
+    <tr>
+      <td><strong>第 11 期</strong></td>
+      <td align="center">2026-12-17</td>
+      <td>Agent Skills, MCP, AI Coding, 本地推理</td>
+      <td align="center"><a href="./weekly/2026/2026-12-17-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 10 期</strong></td>
+      <td align="center">2026-12-10</td>
+      <td>Windows MCP, 睡眠烧 Token, 8GB 跑 35B, Anthropic &amp; OpenAI</td>
+      <td align="center"><a href="./weekly/2026/2026-12-10-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 9 期</strong></td>
+      <td align="center">2026-12-03</td>
+      <td>Rust MCP, Anti-Slop, Self-Hosting, 秘密模型讨论</td>
+      <td align="center"><a href="./weekly/2026/2026-12-03-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr><td colspan="4"><strong>11月</strong></td></tr>
+    <tr>
+      <td><strong>第 8 期</strong></td>
+      <td align="center">2026-11-26</td>
+      <td>Anthropic 研发实践, 游戏 Agent, 本地推理, 桌面桌宠</td>
+      <td align="center"><a href="./weekly/2026/2026-11-26-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 7 期</strong></td>
+      <td align="center">2026-11-19</td>
+      <td>Antigravity 插件, Mobile 测试, 推理优化 Skill, Satya Nadella</td>
+      <td align="center"><a href="./weekly/2026/2026-11-19-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 6 期</strong></td>
+      <td align="center">2026-11-12</td>
+      <td>MCP 控手机, 本地个人 Agent, 视觉讲解 Skill, GGUF 量化</td>
+      <td align="center"><a href="./weekly/2026/2026-11-12-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 5 期</strong></td>
+      <td align="center">2026-11-05</td>
+      <td>Agent Skills, 架构图, 代码面试, AWS Trainium</td>
+      <td align="center"><a href="./weekly/2026/2026-11-05-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr><td colspan="4"><strong>10月</strong></td></tr>
+    <tr>
+      <td><strong>第 4 期</strong></td>
+      <td align="center">2026-10-29</td>
+      <td>Anthropic S-1, Agent 安全, Codebase Map, 端侧 Agent</td>
+      <td align="center"><a href="./weekly/2026/2026-10-29-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 3 期</strong></td>
+      <td align="center">2026-10-22</td>
+      <td>Render Agent, 代码理解, Apple Silicon, Benchmark</td>
+      <td align="center"><a href="./weekly/2026/2026-10-22-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 2 期</strong></td>
+      <td align="center">2026-10-15</td>
+      <td>Blender Skill, Cost Control, Anthropic, MoE 推理</td>
+      <td align="center"><a href="./weekly/2026/2026-10-15-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
+      <td><strong>第 1 期</strong></td>
+      <td align="center">2026-10-08</td>
+      <td>Agent Skills, Claude Code, 本地大模型, Haiku 5.5</td>
+      <td align="center"><a href="./weekly/2026/2026-10-08-weekly.md">阅读本期</a></td>
+    </tr>
+  </tbody>
+</table>
 <!-- WEEKLY_INDEX_END -->
 
 ---
