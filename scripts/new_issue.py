@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scaffold a new DevWeekly issue from template and update monthly index in README.md."""
+"""Scaffold a new AIWeekly issue from template and update monthly index in README.md."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ INDEX_END = "<!-- WEEKLY_INDEX_END -->"
 def parse_args() -> argparse.Namespace:
     """Parse CLI arguments."""
     parser = argparse.ArgumentParser(
-        description="Create a new DevWeekly issue draft and register it in README.md."
+        description="Create a new AIWeekly issue draft and register it in README.md."
     )
     parser.add_argument("--issue", type=int, required=True, help="Issue number (e.g. 12)")
     parser.add_argument(

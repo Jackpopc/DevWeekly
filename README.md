@@ -1,13 +1,13 @@
 <div align="center">
 
-# DevWeekly
+# AIWeekly
 
-**AI 时代的开发者周刊 · 聚焦 Agent / Skill 生态、AI 效率工具与一线硬核洞见**
+**AI 时代精选周刊 · 聚焦 Agent / Skill 生态、AI 效率工具与一线硬核洞见**
 
 <p>
-  <a href="https://github.com/Jackpopc/DevWeekly/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Jackpopc/DevWeekly?style=flat-square&color=blue"></a>
-  <a href="https://github.com/Jackpopc/DevWeekly/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/Jackpopc/DevWeekly?style=flat-square&color=orange"></a>
-  <a href="https://github.com/Jackpopc/DevWeekly/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/Jackpopc/DevWeekly?style=flat-square&color=green"></a>
+  <a href="https://github.com/Jackpopc/AIWeekly/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Jackpopc/AIWeekly?style=flat-square&color=blue"></a>
+  <a href="https://github.com/Jackpopc/AIWeekly/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/Jackpopc/AIWeekly?style=flat-square&color=orange"></a>
+  <a href="https://github.com/Jackpopc/AIWeekly/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/Jackpopc/AIWeekly?style=flat-square&color=green"></a>
   <img alt="Update Schedule" src="https://img.shields.io/badge/Update-Every%20Friday-8A2BE2?style=flat-square">
   <img alt="Focus" src="https://img.shields.io/badge/Focus-AI%20%7C%20Skills%20%7C%20DevTools-0ea5e9?style=flat-square">
 </p>
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **DevWeekly 全新升级**：告别过去单一的“泛开源列表”模式，新版周刊全面聚焦 **AI 工程实践与开发者效率**——以可直接上手的 **Skill / Agent / AI 工具** 为主力，搭配 **X（Twitter）一线大佬思考、幕后故事与深度好文的核心观点提炼**，每周为你过滤噪音、留存高密度信息。
+> **AIWeekly 全新升级**：告别过去单一的“泛开源列表”模式，新版周刊全面聚焦 **AI 工程实践与开发者效率**——以可直接上手的 **Skill / Agent / AI 工具** 为主力，搭配 **X（Twitter）一线大佬思考、幕后故事与深度好文的核心观点提炼**，每周为你过滤噪音、留存高密度信息。
 
 ---
 
@@ -129,8 +129,8 @@
 
 好工具、好文章值得被更多人看到！欢迎通过 GitHub Issue 自荐或推荐：
 
-- 🔧 **[推荐开源项目 / Skill / AI 工具](https://github.com/Jackpopc/DevWeekly/issues/new?template=submit-project.yml)**
-- 💡 **[推荐好文 / X 大佬观点 / 深度思考](https://github.com/Jackpopc/DevWeekly/issues/new?template=submit-article.yml)**
+- 🔧 **[推荐开源项目 / Skill / AI 工具](https://github.com/Jackpopc/AIWeekly/issues/new?template=submit-project.yml)**
+- 💡 **[推荐好文 / X 大佬观点 / 深度思考](https://github.com/Jackpopc/AIWeekly/issues/new?template=submit-article.yml)**
 - 📝 维护者可直接使用 [`templates/weekly-template.md`](./templates/weekly-template.md) 或运行 `python3 scripts/new_issue.py` 快速生成新一期周刊。
 
 ---
@@ -139,7 +139,7 @@
 
 每周五定期发布，以下渠道同步更新：
 
-1. **GitHub**：点击右上角 **Star** 并 **Watch** 本仓库 [DevWeekly](https://github.com/Jackpopc/DevWeekly)
+1. **GitHub**：点击右上角 **Star** 并 **Watch** 本仓库 [AIWeekly](https://github.com/Jackpopc/AIWeekly)
 2. **知乎**：关注 [Jackpop](https://www.zhihu.com/people/sharetechlee/activities)
 3. **微信公众号**：关注并星标 **[平凡而诗意](https://mp.weixin.qq.com/s/hTZAGgkiMS0XPZ9OHQxFJg)**（进阶技术 · 优质资源 · 实用工具）
 

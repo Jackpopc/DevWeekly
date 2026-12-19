@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect high-signal weekly candidates for DevWeekly 2.0.
+"""Collect high-signal weekly candidates for AIWeekly.
 
 Uses Python standard library only. Fetches GitHub trending/new repos,
 Hacker News discussions, curated RSS/Atom feeds, and repo Issue submissions,
@@ -26,13 +26,13 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_PATH = ROOT / "scripts" / "sources.json"
 DRAFTS_DIR = ROOT / "drafts"
-USER_AGENT = "DevWeekly-Curator/2.0 (+https://github.com/Jackpopc/DevWeekly)"
+USER_AGENT = "AIWeekly-Curator/1.0 (+https://github.com/Jackpopc/AIWeekly)"
 
 
 def parse_args() -> argparse.Namespace:
     """Parse CLI arguments."""
     parser = argparse.ArgumentParser(
-        description="Collect DevWeekly 2.0 candidates from curated sources."
+        description="Collect AIWeekly candidates from curated sources."
     )
     parser.add_argument(
         "--days",
@@ -292,7 +292,7 @@ def render_markdown(
 ) -> str:
     """Format collected candidates into a reviewable Markdown checklist."""
     lines = [
-        f"# DevWeekly 2.0 候选池（{today_str}）",
+        f"# AIWeekly 候选池（{today_str}）",
         "",
         f"> 统计窗口：过去 {days_back} 天 ｜ 已自动过滤往期已收录链接。请勾选 `[x]` 保留项目，再交由 AI 精读整理成正式周刊。",
         "",
@@ -342,7 +342,7 @@ def render_markdown(
         [
             "## 🐦 X（Twitter）大佬动态补充位",
             "",
-            "- [ ] *可由 `devweekly-curator` Skill 通过联网检索补充本周 Anthropic / OpenAI / 开源作者高赞思考*",
+            "- [ ] *可由 `aiweekly-curator` Skill 通过联网检索补充本周 Anthropic / OpenAI / 开源作者高赞思考*",
             "",
         ]
     )
@@ -362,7 +362,7 @@ def main() -> None:
     )
     hn_items = fetch_hacker_news(config.get("hacker_news", {}), days_back, seen_urls)
     rss_items = fetch_rss_feeds(config.get("rss_feeds", []), days_back, seen_urls)
-    issues = fetch_repo_issues(config.get("github_repo_issues", "Jackpopc/DevWeekly"))
+    issues = fetch_repo_issues(config.get("github_repo_issues", "Jackpopc/AIWeekly"))
 
     output_path = Path(args.output) if args.output else DRAFTS_DIR / f"{today_str}-candidates.md"
     output_path.parent.mkdir(parents=True, exist_ok=True)

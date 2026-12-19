@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢为 **DevWeekly** 推荐优质项目！请尽量补充“解决什么问题”和“核心亮点”，方便编辑整理。
+        感谢为 **AIWeekly** 推荐优质项目！请尽量补充“解决什么问题”和“核心亮点”，方便编辑整理。
   - type: dropdown
     id: category
     attributes:
